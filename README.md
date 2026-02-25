@@ -118,7 +118,7 @@ The focus was on simplicity, usability, and smooth appointment booking flow.
 <img width="393" height="852" alt="06_Confirmation" src="https://github.com/user-attachments/assets/7c93d232-b843-4d31-9eab-3dbd1ed84ffa" />
 <img width="393" height="852" alt="07_Home" src="https://github.com/user-attachments/assets/0cda36bd-7f9f-4b80-8967-da5fc5ec73a3" />
 
-[https://www.figma.com/design/7lipQoFU2DTxL6OQFX0qXI/SmileCare-%E2%80%93-Appointment-App-UI?node-id=0-1&p=f&t=aU0Xn4tzsCOgGiAS-0](https://www.figma.com/design/7lipQoFU2DTxL6OQFX0qXI/SmileCare-%E2%80%93-Appointment-App-UI?node-id=0-1&p=f&t=Qh7JPEzPkYbEyIJg-0)
+https://www.figma.com/design/7lipQoFU2DTxL6OQFX0qXI/SmileCare-%E2%80%93-Appointment-App-UI?node-id=0-1&t=Qh7JPEzPkYbEyIJg-1
 
 
 ---
